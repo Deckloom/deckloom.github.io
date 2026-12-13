@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deckloom — Markdown presentations</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#142f29;background:#f6f7ee;font:16px Arial,sans-serif;height:500vh;--green:#146449;--lime:#d8fe87}main{position:sticky;top:0;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto 1fr auto;padding:0 5vw;background:radial-gradient(ellipse at 86% 44%,var(--mist,#dcead4),transparent 58%);isolation:isolate}nav,footer,.row,.logo,.steps{display:flex;align-items:center;gap:1.3em}nav,footer{justify-content:space-between;padding:3.3vh 0}nav{border-bottom:1px solid #163b3025}.logo{gap:9px;font:bold 26px Arial;letter-spacing:-1.2px}svg{background:#163b30;color:white;padding:6px;border-radius:12px;width:40px}a,button{font:600 15px Arial;color:inherit;text-decoration:none;cursor:pointer}a:hover{text-decoration:underline}button{border:none;background:none;padding:0}.pill{border-radius:40px;background:#163b30;color:white;display:inline-flex;gap:18px;padding:17px 24px;align-items:center}.pill:hover{background:#28674e;text-decoration:none}nav .pill{padding:12px 19px}section{display:grid;grid-template-columns:46% 54%;align-items:center;min-height:0}small,code,.hint,.tag{font:600 12px monospace;text-transform:uppercase;letter-spacing:.1em}small{display:flex;gap:10px;align-items:center;color:var(--green)}small:before{content:'';width:9px;height:9px;border-radius:50%;background:#58af7a;box-shadow:0 0 0 4px #6cbd8e24;margin-left:4px}h1{font-size:min(6.05vw,10vh);line-height:1;letter-spacing:-.075em;margin:.32em 0;font-weight:600}em{font:italic 1.07em/.98 Georgia;color:#236747;letter-spacing:-.065em}p{font-size:clamp(16px,1.4vw,23px);line-height:1.48;color:#446158;max-width:36ch;margin:0 0 1.6em}.stage{position:relative;width:100%;aspect-ratio:1.3;max-height:68vh;perspective:1200px;container-type:inline-size}
+.deck,.screen,.file{position:absolute;width:82%;left:10%;top:19%;aspect-ratio:1.68;border-radius:2.5cqw;box-shadow:0 22px 50px #133d3026;overflow:hidden;transition:transform .85s cubic-bezier(.22,.8,.2,1),opacity .45s;transform-origin:center}
+.deck{padding:5%;background:#ffbb83;transform:translate(6%,-13%) rotate(9deg);color:#542515;font:bold 4cqw Arial}.deck:nth-child(2){background:#b8b2fb;color:#302657;transform:translate(-5%,-7%) rotate(-7deg)}
+.deck b{display:block;font:600 1.9cqw monospace;letter-spacing:.1em;margin-bottom:3cqw}
+.deck.hero{background:#124a38;color:#fbfff2;transform:rotate(-2deg) translateY(6%);display:flex;flex-direction:column;justify-content:space-between;font-size:6.7cqw;letter-spacing:-.06em;line-height:1}
+.hero i{font:italic 1.1em Georgia;letter-spacing:-.04em;color:var(--lime)}.hero b{margin:0}.hero strong{position:relative;z-index:2}.art{position:absolute;inset:0;left:40%;display:grid;place-items:center;transform:translate(13%,8%)}.art span{position:absolute;border:1px solid #ddff9c;width:86%;height:44%;border-radius:100%;transform:rotate(calc(var(--i)*10deg + var(--spin,0deg)))}.art:after{content:'';width:24%;aspect-ratio:1;border-radius:50%;background:var(--lime)}
+.file{background:white;transform:translate(-15%,34%) rotate(-5deg);width:45%;top:62%;padding:3cqw;font:2.5cqw/1.6 monospace;aspect-ratio:auto;border:1px solid #17292322}.file b{display:block;color:#567669;font-size:2cqw;border-bottom:1px solid #dae3da;padding-bottom:1cqw;margin-bottom:1cqw}.file span{color:#217552}.screen{background:white;opacity:0;transform:translateY(25%) scale(.8);aspect-ratio:16/9;width:98%;left:2%;top:14%;pointer-events:none}.screen img{width:100%;height:100%;object-fit:contain}
+main:not([data-step="0"]) .deck{transform:translateY(-55%) scale(.7);opacity:0}
+main:not([data-step="0"]) .file{transform:translateY(120%);opacity:0}
+main:is([data-step="1"],[data-step="2"],[data-step="3"]) .screen{opacity:1;transform:none}
+main[data-step="4"] .deck.hero{opacity:1;transform:scale(1.13)}
+.steps{gap:6px}.steps button{width:clamp(32px,5vw,86px);height:36px;position:relative}.steps button:before{content:'';display:block;background:#c9d6cb;height:4px;border-radius:9px}.steps button[aria-current=true]:before{background:#216246}
+.hint{display:flex;align-items:center;gap:12px}.arrow{display:grid;place-items:center;border:1px solid #aebfb2;border-radius:50%;width:40px;height:40px;font-size:22px}.tag{color:#456b5c}
+@media(max-width:850px) and (orientation:portrait){section{grid-template-columns:100%;grid-template-rows:auto auto;align-content:center;gap:1vh}.stage{width:min(86vw,51vh);margin:auto}h1{font-size:min(11vw,6.6vh);margin:.28em 0}p{font-size:min(4vw,2.1vh);margin-bottom:1em;max-width:46ch}nav,footer{padding:1.8vh 0}.logo{font-size:21px}nav .row>a:first-child,.tag{display:none}.pill,nav .pill{padding:12px 15px;gap:8px}a,button{font-size:13px}.hint,small{font-size:10px}.steps button{width:6vw}}
+@media(max-height:540px) and (orientation:landscape){nav,footer{padding:1vh 0}p{font-size:13px;margin-bottom:10px}.stage{width:min(46vw,80vh)}.pill,nav .pill{padding:9px 14px}h1{font-size:8vh}a,button{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+<main data-step="0"><nav><button class="logo" onclick="go(0)"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="2.8"><path d="M9 10V6h7a10 10 0 0 1 0 20H9V15"/><path d="M5 12.5h11.5M13 18h6" stroke-linecap="round"/></svg>Deckloom</button><div class="row"><a href="../demo/index.html">Interactive tour ↗</a><a class="pill" download href="../demo/Deckloom.html">Download ↓</a></div></nav>
+<section><div><div id="copy" aria-live="polite"><small>Markdown presentations</small><h1>Same chapters.<br>Different<br>audience.<br><em>New talk.</em></h1><p>Turn one folder of Markdown into as many presentations as you like. One HTML file, ready to use offline.</p></div>
+<div class="row"><a class="pill" href="../demo/index.html">Try the demo ↗</a><a id="secondary" href="../demo/Deckloom.html">Open the app</a></div></div>
+<div class="stage"><div class="deck"><b>03 / KEYNOTE</b>The big picture</div><div class="deck"><b>02 / WORKSHOP</b>Hands on</div><div class="deck hero"><b>01 / INTRODUCTION</b><strong>Ideas<br>in <i>motion</i></strong><div class="art"></div><b>DECKLOOM &nbsp; / &nbsp; 01</b></div><div class="file"><b>▤ &nbsp; intro.md</b><span>#</span> Ideas in <span>*motion*</span></div><div class="screen"><img alt=""></div></div></section>
+<footer><button class="hint" onclick="go((current+1)%5)"><span class="arrow">↓</span><span id="hint">Scroll to explore</span></button><div class="steps"></div><div class="tag">01 / 05</div></footer></main>
+<script>
+const $=q=>document.querySelector(q),copy=$('#copy'),hero=copy.innerHTML,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches
+const scenes=[['Introduction'],['Live editing','Write once.<br><em>Update every<br>talk.</em>','Edit Markdown beside the live slide. Save a shared chapter and every talk that uses it gets the change.','openedit','#e4defb'],['Automatic sizing','Drop it in.<br><em>It fits.</em>','Drag a photo or video from your folder into the editor. Deckloom keeps its proportions and fits it around your text.','insert','#fce0c7'],['Chapter map','Change the<br><em>running order.</em>','Drag chapters into place. Hide optional sections for a short talk and bring them back for a workshop.','order','#e4e9ff'],['Presentation view','Take the<br><em>stage.</em>','Choose a theme, reveal points one by one and keep notes on your own screen. Share your talk as HTML or PDF.',null,'#d7f0bc']]
+let current=-1
+function go(i){scrollTo({top:i*(document.documentElement.scrollHeight-innerHeight)/4,behavior:reduce?'instant':'smooth'})}
+scenes.forEach(([label],i)=>{let b=document.createElement('button');b.setAttribute('aria-label',label);b.onclick=()=>go(i);$('.steps').append(b)})
+for(let i=0;i<18;i++)$('.art').insertAdjacentHTML('beforeend','<span style="--i:'+i+'"></span>')
+function render(){
+let f=Math.max(0,Math.min(4,4*scrollY/(document.documentElement.scrollHeight-innerHeight))),i=Math.round(f)
+if(!reduce)$('.art').style.setProperty('--spin',f*120+'deg')
+if(i===current)return
+current=i
+let [label,title,text,file,color]=scenes[i]
+$('main').dataset.step=i
+$('main').style.setProperty('--mist',color||'#dcead4')
+copy.innerHTML=i?'<small>'+label+'</small><h1>'+title+'</h1><p>'+text+'</p>':hero
+if(file){$('img').src=file+'.avif';$('img').alt=label+' in Deckloom'}
+if(!reduce)for(let el of [copy,...(file?[$('img')]:[])])el.animate([{opacity:0,transform:'translateY(26px)'},{opacity:1,transform:'none'}],{duration:480,easing:'ease-out'})
+$('.tag').textContent='0'+(i+1)+' / 05'
+$('#secondary').href=i===4?'../demo/Deckloom-source.zip':'../demo/Deckloom.html'
+$('#secondary').textContent=i===4?'GPLv3 source ↓':'Open the app'
+$('#hint').textContent=i===4?'Back to top':'Scroll to explore'
+$('.arrow').textContent=i===4?'↑':'↓'
+Array.from($('.steps').children).forEach((b,j)=>b.setAttribute('aria-current',i===j))
+}
+addEventListener('scroll',render);addEventListener('resize',render);render()
+</script></html>
