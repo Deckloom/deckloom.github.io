@@ -4,7 +4,7 @@
 
 Deckloom turns a folder of plain Markdown files into presentations you can run offline in your browser. Reuse chapters across talks, drag them into order, and let Deckloom fit images and videos to each slide.
 
-[Online demo](https://deckloom.github.io/demo/) · Coming soon. GitHub Pages is still off.
+[Website](https://deckloom.github.io/) · [Open Deckloom](https://deckloom.github.io/Deckloom/) · [Interactive demo](https://deckloom.github.io/demo/)
 
 ![Deckloom homepage](preview.png)
 
@@ -20,4 +20,4 @@ I also reuse chapters across talks. Keeping one Markdown file per chapter means 
 
 ## Preview the website locally
 
-Open `index.html` in your browser. Scroll or use the five navigation buttons. For the app and tour links to work locally, keep the demo repository in a sibling folder named `demo`.
+Open `index.html` in your browser. Scroll or use the five navigation buttons. For the app and tour links to work locally, keep the application and demo repositories in sibling folders named `Deckloom` and `demo`.
