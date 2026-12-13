@@ -20,4 +20,4 @@ I also reuse chapters across talks. Keeping one Markdown file per chapter means 
 
 ## Preview the website locally
 
-Open `index.html` in your browser. Scroll or use the five navigation buttons. For the app and tour links to work locally, keep the application and demo repositories in sibling folders named `Deckloom` and `demo`.
+Open `index.html` in your browser. Scroll down to explore the features. For the app and tour links to work locally, keep the application and demo repositories in sibling folders named `Deckloom` and `demo`.
